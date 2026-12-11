@@ -97,7 +97,7 @@ const home: Home = {
   },
   subline: (
     <>
-      I'm {person.firstName} (Yiu Wai Kong), an {person.role.toLowerCase()} and CG artist at{" "}
+      I'm {person.firstName} (Yiu Wai Kong), an {person.role} and CG Artist at{" "}
       <Text as="span" className="font-xl" weight="strong">
         Manly-Tech Engineering
       </Text>

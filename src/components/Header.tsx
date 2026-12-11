@@ -61,7 +61,9 @@ type HeaderProps = {
 };
 
 export const Header = ({ searchEntries }: HeaderProps) => {
-  const pathname = usePathname() ?? "";
+  // trailingSlash (GitHub Pages) gives "/about/"; compare without the slash
+  const rawPathname = usePathname() ?? "";
+  const pathname = rawPathname.length > 1 ? rawPathname.replace(/\/+$/, "") : rawPathname;
   useChromeVisibility(display.hideHeaderOnScroll);
 
   return (

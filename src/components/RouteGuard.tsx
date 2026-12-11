@@ -33,7 +33,9 @@ function isRouteEnabled(pathname: string | null): boolean {
 }
 
 const RouteGuard: React.FC<RouteGuardProps> = ({ children }) => {
-  const pathname = usePathname();
+  // trailingSlash (GitHub Pages) gives "/about/"; match routes without the slash
+  const rawPathname = usePathname();
+  const pathname = rawPathname && rawPathname.length > 1 ? rawPathname.replace(/\/+$/, "") : rawPathname;
   const router = useRouter();
   // Both are known from the path alone, so public pages render their content
   // on the server (crawlers and first paint see it); only a protected page
