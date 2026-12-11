@@ -158,17 +158,17 @@ const about: About = {
     description: (
       <>
         A multidisciplinary journey bridging high-end CG visual storytelling, ISO standards,
-        professional training, and full-scale BIM project leadership. Msc BIM / BIM Trainer / CCBM
+        professional training, and full-scale BIM project leadership. MSc BIM / BIM Trainer / CCBM
         / CCBC / PMP® / BEAM Affiliate.
         <br />
         <br />
         <strong>Achievement &amp; Recognition</strong>
         <br />
-        🏆 <strong>HKIBIM Young BIMer of the Year 2025</strong> – Bronze Award &amp; Special
+        <strong>HKIBIM Young BIMer of the Year 2025</strong> – Bronze Award &amp; Special
         Mention Award, recognised for individual excellence and commitment to innovation, directly
         contributing to the Silver Award-winning C21W02 Automated Car Park A at HKBCF (Phase 1).
         <br />
-        🏆 <strong>Autodesk Hong Kong BIM Award 2024</strong> – Automated Carpark A and B at HKBCF.
+        <strong>Autodesk Hong Kong BIM Award 2024</strong> – Automated Carpark A and B at HKBCF.
       </>
     ),
   },
